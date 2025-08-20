@@ -1,0 +1,7 @@
+Initialization
+Error in getTimes(), typeMismatch(Swift.String, Swift.DecodingError.Context(codingPath: [CodingKeys(stringValue: "data", intValue: nil), CodingKeys(stringValue: "meta", intValue: nil), CodingKeys(stringValue: "method", intValue: nil), CodingKeys(stringValue: "params", intValue: nil)], debugDescription: "Expected to decode String but found a dictionary instead.", underlyingError: nil))
+Optional(salahtimes.Configs(latitude: 35.70161335956978, longitude: 139.70820283594585, calculationMethod: salahtimes.CalculationMethod(id: 3, name: "Muslim World League"), shafaq: "General", midnightMode: 1, calendarMethod: "UAQ"))
+Error fetching data: typeMismatch(Swift.String, Swift.DecodingError.Context(codingPath: [CodingKeys(stringValue: "data", intValue: nil), CodingKeys(stringValue: "meta", intValue: nil), CodingKeys(stringValue: "method", intValue: nil), CodingKeys(stringValue: "params", intValue: nil)], debugDescription: "Expected to decode String but found a dictionary instead.", underlyingError: nil))
+App is about to quit
+
+[Process finished]
